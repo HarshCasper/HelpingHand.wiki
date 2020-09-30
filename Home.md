@@ -2,5 +2,5 @@ Welcome to the HelpingHand wiki!
 
 You can find the build instructions for the project here: :building_construction: 
 
-- [Flutter Application]()
+- [Flutter Application](https://github.com/HarshCasper/HelpingHand/wiki/Build-Instructions-for-the-Flutter-Application)
 - [Image Captioning Backend]()
