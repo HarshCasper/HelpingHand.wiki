@@ -41,7 +41,7 @@ $ python app.py
 | Endpoint | Description  |
 |---|---|
 | `/`  | The Root Endpoint to display a Sample Message  |
-| `/caption`  | The Root Endpoint to display a Sample Message  |
+| `/caption`  | The Endpoint to pass an Image URL and get the Caption  |
 
 
 ## Deployed Version
